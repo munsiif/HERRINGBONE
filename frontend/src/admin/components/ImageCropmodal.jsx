@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { X, Check } from 'lucide-react';
-import './ImageCropModal.css';
+import "./ImageCropModal.css";
 
 const TARGET_W = 800;
 const TARGET_H = 1000;
