@@ -1,0 +1,87 @@
+/* Shared Customer Account Layout & Sidebar (Master Design from My Orders) */
+.hb-account-container {
+    max-width: 1180px;
+    margin: 34px auto 0;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: 235px 1fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.hb-account-sidebar {
+    background: #F4EFE6;
+    border: 1px solid #E5DFD2;
+    padding: 18px 14px;
+    color: #14213D;
+}
+
+.hb-account-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.hb-account-nav a {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 14px;
+    font-size: 10.5px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #14213D;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.hb-account-nav a:hover {
+    background: #EAE3D5;
+}
+
+.hb-account-nav a.active {
+    background: #E8E1D3;
+    font-weight: 600;
+}
+
+.hb-side-count {
+    margin-left: auto;
+    font-style: normal;
+    font-size: 10.5px;
+    color: #6B7280;
+}
+
+.hb-account-logout {
+    margin-top: 16px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 11px;
+    padding: 11px 14px;
+    background: transparent;
+    border: none;
+    color: #B42318;
+    font-size: 10.5px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.2s ease;
+}
+
+.hb-account-logout:hover {
+    background: #F9EBEB;
+}
+
+@media (max-width: 900px) {
+    .hb-account-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .hb-account-container {
+        padding: 0 18px;
+    }
+}

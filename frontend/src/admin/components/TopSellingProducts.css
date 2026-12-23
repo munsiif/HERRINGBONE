@@ -1,0 +1,140 @@
+.top-selling-products {
+    padding: 22px;
+    background: #FFFFFF;
+    border: 1px solid #EDE7DE;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.top-products-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.top-products-header h2 {
+    margin: 6px 0 0;
+    color: #142B49;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.top-products-filters {
+    display: flex;
+    gap: 4px;
+}
+
+.top-products-filters button {
+    padding: 5px 8px;
+    border: 1px solid #EDE7DE;
+    background: #FFFFFF;
+    color: #82796E;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.top-products-filters button.active {
+    background: #142B49;
+    color: #FFF9F0;
+    border-color: #142B49;
+}
+
+.top-products-body {
+    flex: 1;
+}
+
+.top-products-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.top-product-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 4px;
+    border: none;
+    border-bottom: 1px solid #F0EBE4;
+    background: transparent;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.top-product-item:hover {
+    background: #FAF8F3;
+}
+
+.top-product-rank {
+    color: #A18B6D;
+    font-size: 10px;
+    font-weight: 600;
+    width: 20px;
+    flex-shrink: 0;
+}
+
+.top-product-image {
+    width: 42px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #F3EFE8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #A18B6D;
+    overflow: hidden;
+}
+
+.top-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.top-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.top-product-info h3 {
+    margin: 0 0 4px;
+    color: #142B49;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.top-product-info span {
+    color: #968B7D;
+    font-size: 9px;
+}
+
+.top-product-item > strong {
+    color: #142B49;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.view-all-products {
+    width: 100%;
+    margin-top: 16px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #EDE7DE;
+    color: #142B49;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.view-all-products:hover {
+    background: #FAF8F3;
+}

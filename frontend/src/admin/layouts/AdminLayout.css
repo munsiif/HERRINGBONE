@@ -1,0 +1,26 @@
+
+.admin-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background: #FFF9F0;
+}
+
+.admin-main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #FFF9F0;
+}
+
+@media (max-width: 650px) {
+    .admin-layout {
+        width: 100%;
+    }
+
+    .admin-main-content {
+        width: 100%;
+        min-width: 0;
+    }
+}

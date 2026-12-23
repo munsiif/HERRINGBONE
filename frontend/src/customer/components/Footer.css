@@ -1,0 +1,132 @@
+.hb-footer {
+    background: var(--hb-navy);
+    color: var(--hb-cream);
+    padding: 72px 7% 32px;
+}
+
+.hb-footer-grid {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 249, 240, 0.14);
+}
+
+.hb-footer-brand h2 {
+    font-family: var(--hb-font-serif);
+    font-size: 20px;
+    letter-spacing: 4px;
+    font-weight: 400;
+    color: var(--hb-cream);
+    margin-bottom: 16px;
+}
+
+.hb-footer-brand p {
+    font-size: 13px;
+    line-height: 1.75;
+    color: #C7CFD9;
+    max-width: 280px;
+    margin-bottom: 20px;
+}
+
+.hb-footer-locations {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--hb-gold);
+}
+
+.hb-footer-col h4 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--hb-gold);
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.hb-footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hb-footer-col a {
+    color: #D9DFEA;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.hb-footer-col a:hover {
+    color: var(--hb-gold);
+}
+
+.hb-footer-mini-news {
+    margin-top: 24px;
+}
+
+.hb-footer-mini-news span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--hb-gold);
+    margin-bottom: 8px;
+}
+
+.hb-footer-mini-news form {
+    display: flex;
+    border: 1px solid rgba(255, 249, 240, 0.25);
+}
+
+.hb-footer-mini-news input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 9px 12px;
+    color: var(--hb-cream);
+    font-size: 11px;
+    outline: none;
+}
+
+.hb-footer-mini-news input::placeholder {
+    color: #93A0B2;
+}
+
+.hb-footer-mini-news button {
+    background: var(--hb-gold);
+    color: var(--hb-navy);
+    border: none;
+    padding: 0 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.hb-footer-bottom {
+    max-width: 1240px;
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #93A0B2;
+}
+
+@media (max-width: 900px) {
+    .hb-footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .hb-footer-grid {
+        grid-template-columns: 1fr;
+    }
+}

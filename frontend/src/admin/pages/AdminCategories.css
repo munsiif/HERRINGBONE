@@ -1,0 +1,219 @@
+.admin-catalog-page {
+    padding: 30px;
+    background: #FFF9F0;
+    min-height: 100vh;
+    color: #142B49;
+}
+
+.admin-catalog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.admin-catalog-header h1 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 6px;
+    color: #142B49;
+}
+
+.admin-catalog-header p {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+}
+
+.admin-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 18px;
+    background: #142B49;
+    color: #FFF9F0;
+    border: none;
+    border-radius: 4px;
+    font-size: 12.5px;
+    cursor: pointer;
+}
+
+.admin-ghost-btn {
+    padding: 10px 16px;
+    background: transparent;
+    border: 1px solid #e8e2d8;
+    color: #142B49;
+    border-radius: 4px;
+    font-size: 12.5px;
+    cursor: pointer;
+}
+
+.admin-catalog-form {
+    background: #fff;
+    border: 1px solid #e8e2d8;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 680px;
+}
+
+.admin-catalog-form input,
+.admin-catalog-form textarea,
+.admin-catalog-form select {
+    padding: 10px 12px;
+    border: 1px solid #e8e2d8;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #142B49;
+    background: #FFF9F0;
+}
+
+.admin-form-error {
+    color: #9B1C1C;
+    font-size: 12.5px;
+}
+
+.admin-form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.admin-catalog-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 500px;
+    padding: 8px 12px;
+    background: #fff;
+    border: 1px solid #e8e2d8;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+.admin-catalog-search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #142B49;
+    background: transparent;
+}
+
+.admin-catalog-search button[type="button"] {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #142B49;
+    display: flex;
+}
+
+.admin-catalog-search button[type="submit"] {
+    padding: 8px 14px;
+    background: #142B49;
+    color: #FFF9F0;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.admin-catalog-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #e8e2d8;
+    border-radius: 8px;
+}
+
+.admin-catalog-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.admin-catalog-table th,
+.admin-catalog-table td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e8e2d8;
+    font-size: 13px;
+}
+
+.admin-catalog-table th {
+    font-size: 11px;
+    color: #6b7280;
+    letter-spacing: 0.7px;
+}
+
+.admin-row-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.admin-row-actions button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 10px;
+    border: 1px solid #e8e2d8;
+    background: #FFF9F0;
+    color: #142B49;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.admin-row-actions button.danger {
+    color: #9B1C1C;
+    border-color: #f3c4c4;
+}
+
+.admin-catalog-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 4px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.admin-catalog-pagination > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-catalog-pagination button {
+    padding: 7px 14px;
+    background: #fff;
+    border: 1px solid #e8e2d8;
+    border-radius: 4px;
+    color: #142B49;
+    cursor: pointer;
+}
+
+.admin-catalog-pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+.admin-catalog-header h1 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 6px;
+    color: #142B49;
+}
+.admin-catalog-search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #142B49;
+    background: transparent;
+}

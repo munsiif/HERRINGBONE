@@ -1,0 +1,155 @@
+
+.admin-topbar {
+    height: 58px;
+    padding: 0 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #FFF9F0;
+    border-bottom: 1px solid #EDE7DE;
+}
+
+/* Breadcrumb */
+
+.topbar-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #9A8F80;
+}
+
+.topbar-breadcrumb strong {
+    color: #142B49;
+    font-weight: 600;
+}
+
+/* Search */
+
+.topbar-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 230px;
+    padding: 8px 10px;
+    background: #FFFFFF;
+    border: 1px solid #EDE7DE;
+    color: #8A8176;
+}
+
+.topbar-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 10px;
+    color: #142B49;
+}
+
+.topbar-search input::placeholder {
+    color: #A49A8F;
+}
+
+/* Actions */
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.storefront-link,
+.topbar-icon-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: transparent;
+    border: none;
+    color: #142B49;
+    cursor: pointer;
+}
+
+.storefront-link {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+}
+
+.topbar-icon-button {
+    padding: 5px;
+}
+
+/* Admin profile */
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.admin-profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-align: right;
+}
+
+.admin-profile-info strong {
+    font-size: 10px;
+    font-weight: 500;
+    color: #142B49;
+}
+
+.admin-profile-info span {
+    font-size: 8px;
+    color: #8B806F;
+}
+
+.admin-avatar {
+    width: 29px;
+    height: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #142B49;
+    color: #FFF9F0;
+    border-radius: 50%;
+}
+
+/* TOPBAR LEFT SECTION */
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* MOBILE MENU BUTTON */
+
+.mobile-menu-button {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #142B49;
+    cursor: pointer;
+    padding: 6px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .mobile-menu-button {
+        display: flex;
+    }
+
+    .admin-topbar {
+        padding: 12px 16px;
+    }
+
+}

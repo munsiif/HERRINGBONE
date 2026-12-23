@@ -1,0 +1,96 @@
+.crop-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 43, 73, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.crop-modal {
+    background: #FFF9F0;
+    border: 1px solid #e8e2d8;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 460px;
+    padding: 22px;
+    color: #142B49;
+}
+
+.crop-modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.crop-modal-head h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.crop-modal-head button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #142B49;
+}
+
+.crop-preview-wrap {
+    display: flex;
+    justify-content: center;
+    background: #F0E9DE;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.crop-preview-wrap canvas {
+    max-width: 240px;
+    height: auto;
+    border: 1px solid #d5cec2;
+}
+
+.crop-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.crop-controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+}
+
+.crop-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.crop-cancel-btn {
+    padding: 9px 16px;
+    background: transparent;
+    border: 1px solid #e8e2d8;
+    color: #142B49;
+    cursor: pointer;
+}
+
+.crop-save-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 18px;
+    background: #142B49;
+    color: #FFF9F0;
+    border: none;
+    cursor: pointer;
+}

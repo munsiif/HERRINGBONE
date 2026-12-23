@@ -1,0 +1,229 @@
+.hb-account-page {
+    background: var(--hb-cream);
+    color: var(--hb-navy);
+    min-height: 75vh;
+    padding-bottom: 72px;
+}
+
+/* Main Card */
+.hb-account-card {
+    background: #FFFFFF;
+    border: 1px solid var(--hb-border);
+    padding: 36px;
+}
+
+.hb-account-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 24px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--hb-border);
+}
+
+.hb-account-card-head h1 {
+    font-family: var(--hb-font-serif);
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--hb-navy);
+    margin: 0 0 6px;
+}
+
+.hb-account-card-head p {
+    font-size: 13px;
+    color: var(--hb-text-muted);
+}
+
+.hb-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 1px solid var(--hb-navy);
+    color: var(--hb-navy);
+    background: transparent;
+    text-decoration: none;
+    font-size: 10.5px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.hb-btn-outline:hover {
+    background: var(--hb-navy);
+    color: var(--hb-cream);
+}
+
+/* Profile Overview */
+.hb-profile-hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    background: var(--hb-sand);
+    border: 1px solid var(--hb-border);
+    margin-bottom: 28px;
+}
+
+.hb-profile-avatar-lg {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: var(--hb-navy);
+    color: var(--hb-cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--hb-font-serif);
+    font-size: 28px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.hb-profile-avatar-lg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hb-profile-hero h2 {
+    font-family: var(--hb-font-serif);
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0 0 4px;
+    color: var(--hb-navy);
+}
+
+.hb-profile-hero p {
+    font-size: 13px;
+    color: var(--hb-text-muted);
+}
+
+.hb-profile-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.hb-detail-item {
+    padding: 16px 18px;
+    border: 1px solid var(--hb-border);
+    background: var(--hb-cream);
+}
+
+.hb-detail-item span {
+    display: block;
+    font-size: 9.5px;
+    letter-spacing: 1.6px;
+    color: var(--hb-gold-muted);
+    margin-bottom: 6px;
+}
+
+.hb-detail-item strong {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--hb-navy);
+}
+
+.hb-quick-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.hb-quick-action-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px;
+    border: 1px solid var(--hb-border);
+    background: #FFFFFF;
+    text-decoration: none;
+    color: var(--hb-navy);
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.hb-quick-action-tile:hover {
+    border-color: var(--hb-navy);
+    background: var(--hb-sand);
+}
+
+.hb-quick-action-tile strong {
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.hb-quick-action-tile span {
+    font-size: 11.5px;
+    color: var(--hb-text-muted);
+}
+
+/* Image Uploader on Edit Profile */
+.hb-image-upload-box {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 20px;
+    background: var(--hb-sand);
+    border: 1px solid var(--hb-border);
+    margin-bottom: 26px;
+    flex-wrap: wrap;
+}
+
+.hb-image-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hb-image-btn-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.hb-btn-danger-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    border: 1px solid #E5A9A9;
+    color: #9B1C1C;
+    background: #FFFFFF;
+    font-size: 10.5px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.hb-btn-danger-outline:hover {
+    background: #FDF2F2;
+}
+
+.hb-image-hint {
+    font-size: 11.5px;
+    color: var(--hb-text-muted);
+}
+
+.hb-form-narrow {
+    max-width: 560px;
+}
+
+@media (max-width: 900px) {
+    .hb-quick-actions-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .hb-account-card {
+        padding: 22px 18px;
+    }
+
+    .hb-profile-details-grid {
+        grid-template-columns: 1fr;
+    }
+}

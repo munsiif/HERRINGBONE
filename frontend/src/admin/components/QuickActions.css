@@ -1,0 +1,55 @@
+
+.quick-actions {
+    padding: 22px;
+    background: #FFFFFF;
+    border: 1px solid #EDE7DE;
+    min-width: 0;
+}
+
+.quick-actions h2 {
+    margin: 7px 0 18px;
+    color: #142B49;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.quick-actions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.quick-action-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    background: #FAF8F3;
+    border: 1px solid #F0EBE4;
+    text-align: left;
+    cursor: pointer;
+    color: #142B49;
+    transition: 0.2s ease;
+}
+
+.quick-action-item:hover {
+    background: #F2EDE4;
+}
+
+.quick-action-item > svg {
+    flex-shrink: 0;
+    color: #A18B6D;
+}
+
+.quick-action-item h3 {
+    margin: 0 0 4px;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.quick-action-item span {
+    color: #968B7D;
+    font-size: 9px;
+}

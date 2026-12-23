@@ -1,0 +1,354 @@
+.admin-ops-page {
+    padding: 30px;
+    background: #FFF9F0;
+    min-height: 100vh;
+    color: #142B49;
+}
+
+.admin-ops-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.admin-ops-header h1 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 6px;
+    color: #142B49;
+}
+
+.admin-ops-header p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0;
+}
+
+.admin-ops-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e9e3d9;
+}
+
+.admin-ops-tab {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 10px 16px;
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #6b7280;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.admin-ops-tab.active {
+    color: #142B49;
+    border-bottom-color: #142B49;
+    font-weight: 600;
+}
+
+.admin-ops-toolbar {
+    background: #fff;
+    border: 1px solid #e9e3d9;
+    padding: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.admin-ops-search {
+    flex: 1 1 240px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #e2dbd0;
+    padding: 8px 12px;
+    background: #FFFDF9;
+}
+
+.admin-ops-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 13px;
+    color: #142B49;
+}
+
+.admin-ops-select,
+.admin-ops-date {
+    border: 1px solid #e2dbd0;
+    background: #FFFDF9;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    color: #142B49;
+}
+
+.admin-ops-card {
+    background: #fff;
+    border: 1px solid #e9e3d9;
+    overflow-x: auto;
+}
+
+.admin-ops-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.admin-ops-table th {
+    text-align: left;
+    padding: 13px 14px;
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #6b7280;
+    border-bottom: 1px solid #e9e3d9;
+    background: #FAF6EE;
+    white-space: nowrap;
+}
+
+.admin-ops-table td {
+    padding: 14px;
+    border-bottom: 1px solid #f2ede3;
+    vertical-align: middle;
+}
+
+.admin-ops-table tr:hover td {
+    background: #FFFDF9;
+}
+
+.admin-ops-muted {
+    font-size: 11.5px;
+    color: #6b7280;
+    display: block;
+}
+
+.hb-badge {
+    display: inline-block;
+    padding: 4px 9px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 2px;
+    white-space: nowrap;
+}
+
+.hb-badge-pending,
+.hb-badge-pending_payment,
+.hb-badge-placed,
+.hb-badge-requested,
+.hb-badge-low_stock {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.hb-badge-confirmed,
+.hb-badge-approved,
+.hb-badge-shipped,
+.hb-badge-out_for_delivery {
+    background: #E0E7FF;
+    color: #1E3A8A;
+}
+
+.hb-badge-delivered,
+.hb-badge-paid,
+.hb-badge-completed,
+.hb-badge-in_stock {
+    background: #D1FAE5;
+    color: #065F46;
+}
+
+.hb-badge-cancelled,
+.hb-badge-failed,
+.hb-badge-rejected,
+.hb-badge-out_of_stock {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.hb-badge-refund_pending,
+.hb-badge-refunded {
+    background: #F3E8FF;
+    color: #6B21A8;
+}
+
+.admin-ops-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border: 1px solid #142B49;
+    background: #142B49;
+    color: #FFF9F0;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.admin-ops-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.admin-ops-btn-outline {
+    background: transparent;
+    color: #142B49;
+}
+
+.admin-ops-btn-danger {
+    background: #991B1B;
+    border-color: #991B1B;
+    color: #fff;
+}
+
+.admin-ops-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    border-top: 1px solid #e9e3d9;
+    font-size: 12.5px;
+    color: #6b7280;
+}
+
+.admin-ops-state {
+    padding: 48px 20px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 13.5px;
+}
+
+.admin-ops-alert {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #FCA5A5;
+    background: #FEF2F2;
+    color: #991B1B;
+    font-size: 13px;
+}
+
+.admin-ops-success {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #86EFAC;
+    background: #F0FDF4;
+    color: #166534;
+    font-size: 13px;
+}
+
+/* Order Detail Grid */
+.admin-od-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.admin-od-panel {
+    background: #fff;
+    border: 1px solid #e9e3d9;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.admin-od-panel h2 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0ebe1;
+}
+
+.admin-od-kv {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 8px 12px;
+    font-size: 13px;
+}
+
+.admin-od-kv span {
+    color: #6b7280;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Modal */
+.admin-ops-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1200;
+}
+
+.admin-ops-modal {
+    background: #fff;
+    border: 1px solid #e9e3d9;
+    width: 100%;
+    max-width: 540px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 24px;
+}
+
+.admin-ops-modal h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 14px;
+}
+
+.admin-ops-field {
+    margin-bottom: 14px;
+}
+
+.admin-ops-field label {
+    display: block;
+    font-size: 10.5px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.admin-ops-field input,
+.admin-ops-field select,
+.admin-ops-field textarea {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #e2dbd0;
+    font-size: 13px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+@media (max-width: 960px) {
+    .admin-od-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-ops-page {
+        padding: 18px 14px;
+    }
+}

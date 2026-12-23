@@ -1,0 +1,139 @@
+.sales-overview {
+    background: #FFFFFF;
+    border: 1px solid #EDE7DE;
+    padding: 22px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sales-overview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.section-eyebrow {
+    display: block;
+    color: #A18B6D;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.sales-overview-header h2 {
+    margin: 6px 0 0;
+    color: #142B49;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.sales-period-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.sales-period-filters button {
+    padding: 6px 10px;
+    border: 1px solid #EDE7DE;
+    background: #FFFFFF;
+    color: #82796E;
+    font-size: 9px;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+}
+
+.sales-period-filters button.active {
+    background: #142B49;
+    color: #FFF9F0;
+    border-color: #142B49;
+}
+
+.sales-breakdown-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+    padding: 14px;
+    background: #FAF8F3;
+    border: 1px solid #F0EBE4;
+}
+
+.sales-breakdown-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.sales-breakdown-item span {
+    color: #8A8176;
+    font-size: 9px;
+    letter-spacing: 0.8px;
+}
+
+.sales-breakdown-item strong {
+    color: #142B49;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.sales-breakdown-item small {
+    color: #8A8176;
+    font-size: 9px;
+}
+
+.sales-breakdown-item small.delta-up {
+    color: #466A4A;
+}
+
+.sales-breakdown-item small.delta-down {
+    color: #9E4738;
+}
+
+.sales-chart {
+    width: 100%;
+    height: 270px;
+    margin-top: 18px;
+}
+
+.sales-tooltip {
+    background: #FFFFFF;
+    border: 1px solid #E7DED1;
+    padding: 10px 12px;
+    font-size: 11px;
+    box-shadow: 0 4px 12px rgba(20, 43, 73, 0.08);
+}
+
+.sales-tooltip-label {
+    color: #142B49;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.sales-tooltip-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 3px;
+}
+
+@media (max-width: 900px) {
+    .sales-breakdown-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .sales-breakdown-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .sales-chart {
+        height: 230px;
+    }
+}

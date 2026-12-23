@@ -1,0 +1,192 @@
+.admin-product-form {
+    max-width: 720px;
+}
+
+.admin-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.admin-publish-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.admin-upload-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border: 1px dashed #142B49;
+    border-radius: 4px;
+    font-size: 12.5px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.admin-image-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.admin-image-tile {
+    position: relative;
+    width: 84px;
+    height: 105px;
+    border: 1px solid #e8e2d8;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.admin-image-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.admin-image-tile-actions {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    display: flex;
+    gap: 4px;
+}
+
+.admin-image-tile-actions button {
+    background: rgba(255, 249, 240, 0.92);
+    border: 1px solid #e8e2d8;
+    border-radius: 3px;
+    padding: 3px;
+    cursor: pointer;
+    color: #142B49;
+}
+
+.admin-image-tile-actions button.is-primary {
+    background: #142B49;
+    color: #C5A46D;
+}
+
+.admin-prod-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-prod-thumb {
+    width: 34px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 3px;
+    border: 1px solid #e8e2d8;
+}
+
+.admin-field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.admin-image-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-image-label {
+    font-size: 11px;
+    letter-spacing: 0.6px;
+    color: #5f6b7a;
+}
+
+.admin-status-pill {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.admin-status-pill.published {
+    background: #eff7f0;
+    color: #1b5e20;
+}
+
+.admin-status-pill.unpublished {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* Delete Confirmation Modal */
+.admin-confirm-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 43, 73, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.admin-confirm-modal {
+    background: #FFF9F0;
+    border: 1px solid #e8e2d8;
+    border-radius: 8px;
+    max-width: 420px;
+    width: 100%;
+    padding: 26px;
+    text-align: center;
+    color: #142B49;
+}
+
+.admin-confirm-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #fdf2f2;
+    color: #9b1c1c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+}
+
+.admin-confirm-modal h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 8px;
+}
+
+.admin-confirm-modal p {
+    font-size: 13px;
+    color: #5f6b7a;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.admin-confirm-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.admin-danger-btn {
+    padding: 10px 18px;
+    background: #9b1c1c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 12.5px;
+    cursor: pointer;
+}
+
+.admin-danger-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

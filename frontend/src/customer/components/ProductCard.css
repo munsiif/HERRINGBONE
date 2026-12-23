@@ -1,0 +1,116 @@
+.hb-product-card {
+    background: #FFFFFF;
+    border: 1px solid var(--hb-border);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hb-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(20, 43, 73, 0.08);
+}
+
+.hb-product-img-wrap {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: var(--hb-sand);
+}
+
+.hb-product-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.hb-product-card:hover .hb-product-img-wrap img {
+    transform: scale(1.04);
+}
+
+.hb-product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--hb-navy);
+    color: var(--hb-cream);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    padding: 4px 8px;
+    z-index: 2;
+}
+
+.hb-wishlist-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(255, 249, 240, 0.92);
+    border: 1px solid var(--hb-border);
+    color: var(--hb-navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.hb-wishlist-btn:hover {
+    background: var(--hb-navy);
+    color: var(--hb-cream);
+}
+
+.hb-wishlist-btn.is-saved {
+    background: var(--hb-navy);
+    color: var(--hb-gold);
+}
+
+.hb-product-info {
+    padding: 16px;
+}
+
+.hb-product-fabric {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--hb-gold-muted);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.hb-product-title {
+    font-family: var(--hb-font-serif);
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--hb-navy);
+    margin-bottom: 12px;
+    letter-spacing: 0.4px;
+}
+
+.hb-product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hb-product-price {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--hb-navy);
+}
+
+.hb-swatches {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.hb-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid #D5CEC2;
+}

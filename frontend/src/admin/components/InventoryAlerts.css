@@ -1,0 +1,104 @@
+.inventory-alerts {
+    padding: 22px;
+    background: #FFFFFF;
+    border: 1px solid #EDE7DE;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.inventory-alerts-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.inventory-alerts-header h2 {
+    margin: 6px 0 0;
+    color: #142B49;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.inventory-alerts-header svg {
+    color: #B58A50;
+}
+
+.inventory-alerts-body {
+    flex: 1;
+}
+
+.inventory-alerts-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.inventory-alert-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 4px;
+    border: none;
+    border-bottom: 1px solid #F0EBE4;
+    background: transparent;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.inventory-alert-item:hover {
+    background: #FAF8F3;
+}
+
+.inventory-alert-meta {
+    min-width: 0;
+    flex: 1;
+}
+
+.inventory-alert-item h3 {
+    margin: 0 0 4px;
+    color: #142B49;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.inventory-alert-item span {
+    color: #968B7D;
+    font-size: 9px;
+}
+
+.inventory-alert-item strong {
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.stock-low {
+    color: #B56A4B;
+}
+
+.stock-critical {
+    color: #9E4738;
+}
+
+.inventory-manage-link {
+    width: 100%;
+    margin-top: 14px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #EDE7DE;
+    color: #142B49;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.inventory-manage-link:hover {
+    background: #FAF8F3;
+}

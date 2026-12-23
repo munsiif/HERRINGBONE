@@ -1,0 +1,126 @@
+.hb-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--hb-navy);
+    color: var(--hb-cream);
+}
+
+.hb-announcement {
+    background: var(--hb-navy-dark);
+    color: #D8CFC2;
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255, 249, 240, 0.1);
+}
+
+.hb-nav {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.hb-logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--hb-cream);
+}
+
+.hb-logo-title {
+    font-family: var(--hb-font-serif);
+    font-size: 20px;
+    letter-spacing: 4px;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.hb-logo-sub {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    color: var(--hb-gold);
+    margin-top: 3px;
+}
+
+.hb-nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+.hb-nav-links a {
+    color: var(--hb-cream);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    transition: color 0.2s ease;
+}
+
+.hb-nav-links a:hover {
+    color: var(--hb-gold);
+}
+
+.hb-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.hb-nav-actions button,
+.hb-nav-actions a {
+    background: transparent;
+    border: none;
+    color: var(--hb-cream);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.hb-nav-actions button:hover,
+.hb-nav-actions a:hover {
+    color: var(--hb-gold);
+}
+
+.hb-cart-btn {
+    position: relative;
+}
+
+.hb-cart-badge {
+    position: absolute;
+    top: -4px;
+    right: -6px;
+    background: var(--hb-gold);
+    color: var(--hb-navy);
+    font-size: 9px;
+    font-weight: 700;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 960px) {
+    .hb-nav-links {
+        display: none;
+    }
+
+    .hb-nav {
+        padding: 14px 20px;
+    }
+}

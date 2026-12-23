@@ -1,0 +1,95 @@
+.hb-skeleton-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 8px 0;
+}
+
+.hb-skeleton-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.hb-skeleton-line {
+    height: 12px;
+    background: linear-gradient(90deg, #F4EFE7 25%, #FAF7F2 50%, #F4EFE7 75%);
+    background-size: 200% 100%;
+    animation: hbShimmer 1.4s infinite ease-in-out;
+}
+
+.hb-skeleton-line--title {
+    width: 68%;
+}
+
+.hb-skeleton-line--sub {
+    width: 42%;
+    height: 9px;
+}
+
+.hb-skeleton-chart {
+    height: 240px;
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    padding: 20px 10px 8px;
+}
+
+.hb-skeleton-bar {
+    flex: 1;
+    background: linear-gradient(180deg, #EDE7DE 0%, #F7F3EC 100%);
+    animation: hbShimmer 1.4s infinite ease-in-out;
+}
+
+.hb-widget-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    padding: 36px 16px;
+    color: #8A8176;
+    font-size: 11px;
+}
+
+.hb-widget-state--error svg {
+    color: #9E4738;
+}
+
+.hb-widget-state--empty svg {
+    color: #B4A899;
+}
+
+.hb-widget-state p {
+    margin: 0;
+    max-width: 300px;
+    line-height: 1.5;
+}
+
+.hb-retry-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border: 1px solid #142B49;
+    background: transparent;
+    color: #142B49;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.hb-retry-btn:hover {
+    background: #142B49;
+    color: #FFF9F0;
+}
+
+@keyframes hbShimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}

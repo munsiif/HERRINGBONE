@@ -1,0 +1,478 @@
+.hb-rack-section {
+    background-color: #FAF8F5;
+    color: #0F1E36;
+    padding: 84px 7%;
+    border-top: 1px solid rgba(15, 30, 54, 0.12);
+    border-bottom: 1px solid rgba(15, 30, 54, 0.12);
+}
+
+.hb-rack-container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.hb-rack-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 48px;
+}
+
+.hb-rack-eyebrow {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2.8px;
+    text-transform: uppercase;
+    color: #A8895C;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.hb-rack-title {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 400;
+    letter-spacing: 0.6px;
+    color: #0F1E36;
+    margin: 0 0 14px;
+}
+
+.hb-rack-lead {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #4B5B73;
+    margin: 0;
+}
+
+/* ── Horizontal Hanging Rail & Garments ────────────────────────── */
+.hb-rack-stage {
+    position: relative;
+    padding-top: 14px;
+    margin-bottom: 36px;
+}
+
+.hb-rack-rail {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 10px;
+}
+
+.hb-rack-rail-bar {
+    flex: 1;
+    height: 4px;
+    background: linear-gradient(180deg, #1E3254 0%, #0F1E36 60%, #091324 100%);
+    border-radius: 2px;
+    box-shadow: 0 3px 8px rgba(15, 30, 54, 0.18);
+}
+
+.hb-rack-rail-cap {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #0F1E36;
+    border: 2px solid #C5A46D;
+    flex-shrink: 0;
+}
+
+.hb-rack-garments {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    padding: 0 12px;
+}
+
+.hb-rack-item {
+    appearance: none;
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 0 10px 14px;
+    margin-top: -5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    color: #0F1E36;
+    text-align: center;
+    transition:
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.24s ease,
+        border-color 0.24s ease,
+        background-color 0.24s ease,
+        box-shadow 0.28s ease;
+    transform-origin: top center;
+}
+
+.hb-rack-item.is-active {
+    border-color: rgba(15, 30, 54, 0.22);
+    background-color: rgba(255, 255, 255, 0.55);
+}
+
+.hb-rack-item.is-hovered,
+.hb-rack-item:focus-visible {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #0F1E36;
+    background-color: #FFFFFF;
+    box-shadow: 0 16px 32px rgba(15, 30, 54, 0.12);
+    outline: none;
+    z-index: 2;
+}
+
+.hb-rack-item.is-dimmed {
+    opacity: 0.68;
+}
+
+.hb-rack-item.is-expanded {
+    border-color: #0F1E36;
+    box-shadow: 0 10px 24px rgba(15, 30, 54, 0.1);
+}
+
+.hb-rack-hook {
+    display: flex;
+    justify-content: center;
+    width: 36px;
+    height: 30px;
+    color: #0F1E36;
+    margin-bottom: 6px;
+}
+
+.hb-rack-hook-svg {
+    width: 100%;
+    height: 100%;
+}
+
+.hb-rack-garment-frame {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #F4F0E8;
+    border: 1px solid rgba(15, 30, 54, 0.08);
+    margin-bottom: 12px;
+}
+
+.hb-rack-garment-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hb-rack-item-label {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 13px;
+    line-height: 1.35;
+    color: #0F1E36;
+}
+
+/* ── Fallback Garment Illustration ─────────────────────────────── */
+.hb-rack-fallback {
+    width: 100%;
+    height: 100%;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #0F1E36;
+    background: linear-gradient(180deg, #FAF8F5 0%, #EFEAE0 100%);
+}
+
+.hb-rack-fallback-svg {
+    width: 68%;
+    max-width: 110px;
+    height: auto;
+    opacity: 0.78;
+}
+
+.hb-rack-fallback-label {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 11px;
+    color: #4B5B73;
+    line-height: 1.3;
+}
+
+/* ── Active Caption & CTA Sync Bar ─────────────────────────────── */
+.hb-rack-caption-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 26px 32px;
+    background: #FFFFFF;
+    border: 1px solid #0F1E36;
+}
+
+.hb-rack-caption-meta {
+    max-width: 660px;
+}
+
+.hb-rack-badge {
+    display: inline-block;
+    font-size: 9px;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: #FAF8F5;
+    background: #0F1E36;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+}
+
+.hb-rack-caption-title {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #0F1E36;
+    margin: 0 0 6px;
+}
+
+.hb-rack-caption-subtitle {
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #A8895C;
+    margin: 0 0 8px;
+}
+
+.hb-rack-caption-note {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #4B5B73;
+    margin: 0;
+}
+
+.hb-rack-caption-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.hb-rack-inspect-btn {
+    padding: 13px 22px;
+    background: transparent;
+    color: #0F1E36;
+    border: 1px solid #0F1E36;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hb-rack-inspect-btn:hover {
+    background: #0F1E36;
+    color: #FAF8F5;
+}
+
+.hb-rack-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 24px;
+    background: #0F1E36;
+    color: #FAF8F5;
+    border: 1px solid #0F1E36;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hb-rack-cta-btn:hover {
+    background: #1B3258;
+    border-color: #1B3258;
+}
+
+/* ── Click-to-Inspect Panel ────────────────────────────────────── */
+.hb-rack-inspector {
+    position: relative;
+    margin-top: 24px;
+    padding: 32px;
+    background: #FFFFFF;
+    border: 1px solid #0F1E36;
+    display: grid;
+    grid-template-columns: minmax(260px, 380px) 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.hb-rack-inspector-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FAF8F5;
+    border: 1px solid rgba(15, 30, 54, 0.25);
+    color: #0F1E36;
+    cursor: pointer;
+}
+
+.hb-rack-inspector-close:hover {
+    background: #0F1E36;
+    color: #FAF8F5;
+}
+
+.hb-rack-inspector-media {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hb-rack-inspector-stage {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background: #FAF8F5;
+    border: 1px solid rgba(15, 30, 54, 0.14);
+    overflow: hidden;
+}
+
+.hb-rack-inspector-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hb-rack-side-toggle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #0F1E36;
+}
+
+.hb-rack-side-btn {
+    padding: 10px 12px;
+    background: #FAF8F5;
+    color: #0F1E36;
+    border: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hb-rack-side-btn.is-selected {
+    background: #0F1E36;
+    color: #FAF8F5;
+}
+
+.hb-rack-inspector-title {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #0F1E36;
+    margin: 0 0 8px;
+}
+
+.hb-rack-inspector-subtitle {
+    font-size: 12px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #A8895C;
+    margin: 0 0 16px;
+}
+
+.hb-rack-inspector-note {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #36455D;
+    margin: 0 0 22px;
+}
+
+.hb-rack-inspector-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    color: #5F6B7A;
+    padding: 16px 0;
+    border-top: 1px solid rgba(15, 30, 54, 0.12);
+    border-bottom: 1px solid rgba(15, 30, 54, 0.12);
+    margin-bottom: 24px;
+}
+
+.hb-rack-product-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    background: #0F1E36;
+    color: #FAF8F5;
+    border: 1px solid #0F1E36;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.hb-rack-product-btn:hover {
+    background: #1B3258;
+}
+
+/* ── Optional Editor / Admin Overlay Bar ───────────────────────── */
+.hb-rack-editor-bar {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    background: #0F1E36;
+    color: #FAF8F5;
+    border-radius: 2px;
+}
+
+.hb-rack-editor-bar input {
+    flex: 1;
+    background: rgba(250, 248, 245, 0.1);
+    border: 1px solid rgba(250, 248, 245, 0.25);
+    color: #FAF8F5;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.hb-rack-editor-bar input::placeholder {
+    color: rgba(250, 248, 245, 0.65);
+}
+
+.hb-rack-editor-bar button {
+    padding: 8px 16px;
+    background: #C5A46D;
+    color: #0F1E36;
+    border: none;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (max-width: 960px) {
+    .hb-rack-garments {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hb-rack-caption-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hb-rack-inspector {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .hb-rack-section {
+        padding: 56px 5%;
+    }
+
+    .hb-rack-garments {
+        grid-template-columns: 1fr;
+    }
+}
